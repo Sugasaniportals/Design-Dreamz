@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
-import heroImage from "@assets/generated_images/3d_geometric_hero_background.png";
-import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
+//import heroImage from "@assets/generated_images/3d_geometric_hero_background.png";
+//import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
+import heroImage from "@public/images/3d_geometric_hero_background.png";
+import logoImage from "@pub/images/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function HeroSection() {
   const handleScrollTo = (id: string) => {
@@ -19,14 +21,19 @@ export function HeroSection() {
     >
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${heroImage})` }}
+        // style={{ backgroundImage: `url(${heroImage})` }}
+        style={{
+          backgroundImage:
+            "url(/images/3d_geometric_hero_background.png)",
+        }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
         <div className="flex justify-center mb-8">
           <img
-            src={logoImage}
+            // src={logoImage}
+            src="/images/IMG-20251219-WA0003_1766638851391.jpg"
             alt="Design Dreamz Studio"
             className="h-40 w-auto sm:h-48 drop-shadow-2xl"
             data-testid="img-hero-logo"
