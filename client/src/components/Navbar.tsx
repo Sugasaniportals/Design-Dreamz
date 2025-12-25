@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
-import logoImage from "@assets/generated_images/design_dreamz_studio_logo.png";
+import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 interface NavItem {
   label: string;
@@ -58,7 +58,7 @@ export function Navbar() {
             }}
             data-testid="link-logo"
           >
-            <img src={logoImage} alt="Design Dreamz Studio" className="h-10 w-10" />
+            <img src={logoImage} alt="Design Dreamz Studio" className="h-10 w-auto" />
             <span className="font-semibold text-lg hidden sm:block">
               Design Dreamz Studio
             </span>

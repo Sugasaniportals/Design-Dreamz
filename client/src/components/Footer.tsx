@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SiInstagram, SiLinkedin } from "react-icons/si";
-import logoImage from "@assets/generated_images/design_dreamz_studio_logo.png";
+import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function Footer() {
   const handleNewsletterSubmit = (e: React.FormEvent) => {
@@ -24,8 +24,8 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <img src={logoImage} alt="Design Dreamz Studio" className="h-10 w-10" />
+            <div className="flex items-center gap-3 mb-4">
+              <img src={logoImage} alt="Design Dreamz Studio" className="h-12 w-auto" />
               <span className="font-semibold text-lg">Design Dreamz Studio</span>
             </div>
             <p className="text-muted-foreground mb-4">

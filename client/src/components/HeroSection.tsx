@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
 import heroImage from "@assets/generated_images/3d_geometric_hero_background.png";
-import logoImage from "@assets/generated_images/design_dreamz_studio_logo.png";
+import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function HeroSection() {
   const handleScrollTo = (id: string) => {
@@ -28,7 +28,7 @@ export function HeroSection() {
           <img
             src={logoImage}
             alt="Design Dreamz Studio"
-            className="h-24 w-24 sm:h-32 sm:w-32 drop-shadow-2xl"
+            className="h-40 w-auto sm:h-48 drop-shadow-2xl"
             data-testid="img-hero-logo"
           />
         </div>
