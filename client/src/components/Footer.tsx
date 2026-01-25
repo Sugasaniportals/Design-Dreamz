@@ -26,7 +26,10 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={logoImage} alt="Design Dreamz Studio" className="h-12 w-auto" />
+              <img 
+              // src={logoImage} 
+              src="/images/IMG-20251219-WA0003_1766638851391.jpg"
+              alt="Design Dreamz Studio" className="h-12 w-auto" />
               <span className="font-semibold text-lg">Design Dreamz Studio</span>
             </div>
             <p className="text-muted-foreground mb-4">

@@ -58,7 +58,9 @@ export function Navbar() {
             }}
             data-testid="link-logo"
           >
-            <img src={logoImage} alt="Design Dreamz Studio" className="h-10 w-auto" />
+            <img 
+            src="/images/IMG-20251219-WA0003_1766638851391.jpg"
+            alt="Design Dreamz Studio" className="h-10 w-auto" />
             <span className="font-semibold text-lg hidden sm:block">
               Design Dreamz Studio
             </span>
