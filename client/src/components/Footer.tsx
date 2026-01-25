@@ -2,7 +2,6 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SiInstagram, SiWhatsapp } from "react-icons/si";
 import { Mail, Phone, MapPin } from "lucide-react";
-import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function Footer() {
   const handleNewsletterSubmit = (e: React.FormEvent) => {

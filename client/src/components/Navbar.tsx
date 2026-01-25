@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
-import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 interface NavItem {
   label: string;

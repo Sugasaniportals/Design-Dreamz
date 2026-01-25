@@ -3,13 +3,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { X } from "lucide-react";
-import productDesign from "@assets/generated_images/product_design_portfolio_piece.png";
-import prototypes from "@assets/generated_images/3d_printed_prototypes.png";
-import cadModel from "@assets/generated_images/cad_wireframe_model.png";
-import plasticDesign from "@assets/generated_images/plastic_enclosure_design.png";
 
-// New Portfolio Assets
+// Portfolio Assets
 import img1 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.03_PM_(3)_1769365337404.jpeg";
 import img2 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.03_PM_(4)_1769365337405.jpeg";
 import img3 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.03_PM_1769365337406.jpeg";
@@ -30,7 +25,6 @@ import img17 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.02_PM_(3)_17693653
 import img18 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.02_PM_1769365364202.jpeg";
 import img19 from "@assets/WhatsApp_Image_2026-01-25_at_11.21.59_PM_(1)_1769365388187.jpeg";
 import img20 from "@assets/WhatsApp_Image_2026-01-25_at_11.21.59_PM_1769365388188.jpeg";
-import img21 from "@assets/WhatsApp_Image_2026-01-25_at_11.22.03_PM_(3)_1769365337404.jpeg";
 
 interface PortfolioItem {
   id: number;

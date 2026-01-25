@@ -1,9 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
-//import heroImage from "@assets/generated_images/3d_geometric_hero_background.png";
-//import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
-import heroImage from "@public/images/3d_geometric_hero_background.png";
-import logoImage from "@pub/images/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function HeroSection() {
   const handleScrollTo = (id: string) => {

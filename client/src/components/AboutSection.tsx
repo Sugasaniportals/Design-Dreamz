@@ -1,12 +1,5 @@
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { Award, Clock, Users } from "lucide-react";
-
-const stats = [
-  { icon: Clock, value: "5+", label: "Years Experience" },
-  { icon: Award, value: "200+", label: "Projects Completed" },
-  { icon: Users, value: "50+", label: "Students Trained" },
-];
 
 const expertise = [
   "SolidWorks",
@@ -53,30 +46,14 @@ export function AboutSection() {
             </div>
           </div>
 
-          <div className="space-y-6">
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {stats.map((stat, index) => (
-                <Card key={index} className="text-center" data-testid={`card-stat-${index}`}>
-                  <CardContent className="pt-6">
-                    <div className="flex justify-center mb-3">
-                      <div className="p-3 bg-primary/10 rounded-full">
-                        <stat.icon className="h-6 w-6 text-primary" />
-                      </div>
-                    </div>
-                    <div className="text-3xl font-bold mb-1">{stat.value}</div>
-                    <div className="text-sm text-muted-foreground">{stat.label}</div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-
-            <Card className="bg-primary text-primary-foreground">
-              <CardContent className="p-6">
-                <blockquote className="text-lg italic">
+          <div className="flex items-center justify-center h-full">
+            <Card className="bg-primary text-primary-foreground w-full">
+              <CardContent className="p-8">
+                <blockquote className="text-xl italic">
                   "Our mission is to empower innovators and creators by providing accessible, 
                   high-quality design and prototyping services that turn their visions into reality."
                 </blockquote>
-                <p className="mt-4 font-semibold">— Design Dreamz Studio Team</p>
+                <p className="mt-6 font-semibold text-lg">— Design Dreamz Studio Team</p>
               </CardContent>
             </Card>
           </div>
