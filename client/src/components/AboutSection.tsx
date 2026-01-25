@@ -12,6 +12,7 @@ const expertise = [
   "SolidWorks",
   "AutoCAD",
   "Fusion 360",
+  "Catia V5 & V6",
   "FDM Printing",
   "SLA Printing",
   "Design Consulting",

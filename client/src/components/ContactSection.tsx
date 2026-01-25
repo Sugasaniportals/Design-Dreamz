@@ -167,7 +167,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Email</h3>
-                    <p className="text-muted-foreground">contact@designdreamzstudio.com</p>
+                    <p className="text-muted-foreground">info@designdreamzstudio.com</p>
                   </div>
                 </div>
 
@@ -177,7 +177,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-muted-foreground">+91 XXXXX XXXXX</p>
+                    <p className="text-muted-foreground">+91 81432 76325, 96666 94248</p>
                   </div>
                 </div>
 
@@ -187,7 +187,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Location</h3>
-                    <p className="text-muted-foreground">India</p>
+                    <p className="text-muted-foreground">Vijayawada, AP, India</p>
                   </div>
                 </div>
 
@@ -197,7 +197,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Response Time</h3>
-                    <p className="text-muted-foreground">Within 24 hours</p>
+                    <p className="text-muted-foreground">Within 48 hours</p>
                   </div>
                 </div>
               </CardContent>

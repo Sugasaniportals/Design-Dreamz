@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SiInstagram, SiLinkedin } from "react-icons/si";
+import { Mail, Phone, MapPin } from "lucide-react";
 import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
 export function Footer() {
@@ -87,6 +88,20 @@ export function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-muted-foreground">
+          <div className="mb-4 space-y-2">
+            <p className="flex items-center justify-center gap-2">
+              <Mail className="h-4 w-4" />
+              info@designdreamzstudio.com
+            </p>
+            <p className="flex items-center justify-center gap-2">
+              <Phone className="h-4 w-4" />
+              +91 81432 76325, 96666 94248
+            </p>
+            <p className="flex items-center justify-center gap-2">
+              <MapPin className="h-4 w-4" />
+              Vijayawada, AP, India
+            </p>
+          </div>
           <p>
             &copy; {new Date().getFullYear()} Design Dreamz Studio. All rights reserved.
           </p>
