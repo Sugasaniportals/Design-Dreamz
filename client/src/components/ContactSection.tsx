@@ -33,7 +33,7 @@ export function ContactSection() {
     e.preventDefault();
     setIsSubmitting(true);
     
-    const whatsappNumber = "918143276325";
+    const whatsappNumber = "919666694248";
     const text = `Hello Design Dreamz Studio!%0A%0A*Name:* ${formData.name}%0A*Email:* ${formData.email}%0A*Service:* ${formData.service}%0A*Message:* ${formData.message}`;
     window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
 
@@ -178,7 +178,8 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-muted-foreground">+91 81432 76325, 96666 94248</p>
+                    <p className="text-muted-foreground">+91 96666 94248</p>
+                    <p className="text-muted-foreground">+91 81432 76325</p>
                   </div>
                 </div>
 
@@ -224,7 +225,7 @@ export function ContactSection() {
                     asChild
                     data-testid="button-whatsapp"
                   >
-                    <a href="https://wa.me/918143276325" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/919666694248" target="_blank" rel="noopener noreferrer">
                       <SiWhatsapp className="h-5 w-5" />
                     </a>
                   </Button>

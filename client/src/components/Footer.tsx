@@ -40,7 +40,7 @@ export function Footer() {
                 </a>
               </Button>
               <Button size="icon" variant="ghost" asChild>
-                <a href="https://wa.me/918143276325" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/919666694248" target="_blank" rel="noopener noreferrer">
                   <SiWhatsapp className="h-5 w-5" />
                 </a>
               </Button>
@@ -95,7 +95,7 @@ export function Footer() {
             </p>
             <p className="flex items-center justify-center gap-2">
               <Phone className="h-4 w-4" />
-              +91 81432 76325, 96666 94248
+              +91 96666 94248, +91 81432 76325
             </p>
             <p className="flex items-center justify-center gap-2">
               <MapPin className="h-4 w-4" />
