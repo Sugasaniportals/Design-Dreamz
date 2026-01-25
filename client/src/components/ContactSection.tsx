@@ -6,8 +6,8 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin, Clock, Send } from "lucide-react";
-import { SiInstagram, SiLinkedin } from "react-icons/si";
+import { Mail, Phone, MapPin, Clock, Send, MessageSquare } from "lucide-react";
+import { SiInstagram, SiWhatsapp } from "react-icons/si";
 
 const services = [
   "Product Design",
@@ -33,12 +33,13 @@ export function ContactSection() {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // todo: remove mock functionality - implement actual form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    
+    const whatsappNumber = "918143276325";
+    const text = `Hello Design Dreamz Studio!%0A%0A*Name:* ${formData.name}%0A*Email:* ${formData.email}%0A*Service:* ${formData.service}%0A*Message:* ${formData.message}`;
+    window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
+
     toast({
-      title: "Message Sent!",
-      description: "We'll get back to you within 24 hours.",
+      title: "Opening WhatsApp...",
+      description: "You'll be redirected to send your message.",
     });
     
     setFormData({ name: "", email: "", phone: "", service: "", message: "" });
@@ -213,7 +214,7 @@ export function ContactSection() {
                     asChild
                     data-testid="button-instagram"
                   >
-                    <a href="https://instagram.com/designdreamzstudio" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.instagram.com/designdreamzstudio/" target="_blank" rel="noopener noreferrer">
                       <SiInstagram className="h-5 w-5" />
                     </a>
                   </Button>
@@ -221,10 +222,10 @@ export function ContactSection() {
                     size="icon"
                     variant="outline"
                     asChild
-                    data-testid="button-linkedin"
+                    data-testid="button-whatsapp"
                   >
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-                      <SiLinkedin className="h-5 w-5" />
+                    <a href="https://wa.me/918143276325" target="_blank" rel="noopener noreferrer">
+                      <SiWhatsapp className="h-5 w-5" />
                     </a>
                   </Button>
                 </div>

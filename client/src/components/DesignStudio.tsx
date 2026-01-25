@@ -83,13 +83,23 @@ export function DesignStudio() {
     }
   };
 
-  const getCoordinates = (e: React.MouseEvent<HTMLCanvasElement>) => {
+  const getCoordinates = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current;
     if (!canvas) return { x: 0, y: 0 };
     const rect = canvas.getBoundingClientRect();
+    
+    let clientX, clientY;
+    if ('touches' in e) {
+      clientX = e.touches[0].clientX;
+      clientY = e.touches[0].clientY;
+    } else {
+      clientX = e.clientX;
+      clientY = e.clientY;
+    }
+
     return {
-      x: (e.clientX - rect.left) * (canvas.width / rect.width),
-      y: (e.clientY - rect.top) * (canvas.height / rect.height),
+      x: (clientX - rect.left) * (canvas.width / rect.width),
+      y: (clientY - rect.top) * (canvas.height / rect.height),
     };
   };
 
@@ -106,7 +116,11 @@ export function DesignStudio() {
     setHistoryIndex(newHistory.length - 1);
   };
 
-  const startDrawing = (e: React.MouseEvent<HTMLCanvasElement>) => {
+  const startDrawing = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
+    if ('touches' in e) {
+      // Prevent scrolling when drawing on touch devices
+      e.preventDefault();
+    }
     const { x, y } = getCoordinates(e);
     setIsDrawing(true);
     lastPoint.current = { x, y };
@@ -124,8 +138,11 @@ export function DesignStudio() {
     }
   };
 
-  const draw = (e: React.MouseEvent<HTMLCanvasElement>) => {
+  const draw = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
     if (!isDrawing || !lastPoint.current) return;
+    if ('touches' in e) {
+      e.preventDefault();
+    }
     const canvas = canvasRef.current;
     const ctx = canvas?.getContext("2d");
     if (!ctx) return;
@@ -145,7 +162,7 @@ export function DesignStudio() {
     }
   };
 
-  const stopDrawing = (e: React.MouseEvent<HTMLCanvasElement>) => {
+  const stopDrawing = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
     if (!isDrawing || !startPoint.current) {
       setIsDrawing(false);
       return;
@@ -158,7 +175,16 @@ export function DesignStudio() {
       return;
     }
 
-    const { x, y } = getCoordinates(e);
+    let x, y;
+    if ('changedTouches' in e) {
+      const rect = canvas!.getBoundingClientRect();
+      x = (e.changedTouches[0].clientX - rect.left) * (canvas!.width / rect.width);
+      y = (e.changedTouches[0].clientY - rect.top) * (canvas!.height / rect.height);
+    } else {
+      const coords = getCoordinates(e as React.MouseEvent<HTMLCanvasElement>);
+      x = coords.x;
+      y = coords.y;
+    }
 
     if (selectedTool === "line") {
       ctx.beginPath();
@@ -276,11 +302,14 @@ export function DesignStudio() {
                 ref={canvasRef}
                 width={800}
                 height={500}
-                className="w-full border rounded-md cursor-crosshair bg-white"
+                className="w-full border rounded-md cursor-crosshair bg-white touch-none"
                 onMouseDown={startDrawing}
                 onMouseMove={draw}
                 onMouseUp={stopDrawing}
                 onMouseLeave={stopDrawing}
+                onTouchStart={startDrawing}
+                onTouchMove={draw}
+                onTouchEnd={stopDrawing}
                 data-testid="canvas-design"
               />
             </CardContent>

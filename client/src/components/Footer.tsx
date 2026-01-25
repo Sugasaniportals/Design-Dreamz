@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { SiInstagram, SiLinkedin } from "react-icons/si";
+import { SiInstagram, SiWhatsapp } from "react-icons/si";
 import { Mail, Phone, MapPin } from "lucide-react";
 import logoImage from "@assets/IMG-20251219-WA0003_1766638851391.jpg";
 
@@ -35,13 +35,13 @@ export function Footer() {
             </p>
             <div className="flex gap-2">
               <Button size="icon" variant="ghost" asChild>
-                <a href="https://instagram.com/designdreamzstudio" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.instagram.com/designdreamzstudio/" target="_blank" rel="noopener noreferrer">
                   <SiInstagram className="h-5 w-5" />
                 </a>
               </Button>
               <Button size="icon" variant="ghost" asChild>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-                  <SiLinkedin className="h-5 w-5" />
+                <a href="https://wa.me/918143276325" target="_blank" rel="noopener noreferrer">
+                  <SiWhatsapp className="h-5 w-5" />
                 </a>
               </Button>
             </div>
